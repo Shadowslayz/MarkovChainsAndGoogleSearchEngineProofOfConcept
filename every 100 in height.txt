@@ -1,0 +1,42 @@
+
+Search Algorithm Steps
+
+
+/image positioning
+every 100 in height
+new image and stats with name likes and dislikes
+
+
+/searching
+
+
+
+priotities:
+set as 25% of prob fuzzy
+sort out likely videos based on text--
+split in 2 higher and lower tier  (prioritize closer videos)
+sort 
+comments = 15
+views = 1
+likes = 10
+dislikes = -5
+
+//other 50%
+if has higher overall priority on click goes to top 
+
+x*
+y/50+
+-----
+prob
+
+sort
+
+display
+
+
+
+
+videos
+video id ckicks
+
+ndksa, ds, ddsadasd, ds
